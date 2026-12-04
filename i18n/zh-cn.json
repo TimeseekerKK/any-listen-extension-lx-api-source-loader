@@ -21,7 +21,7 @@
   "error.loadScriptFailed": "加载「{name}」失败，错误信息：{message}",
   "error.parseScriptInfoFailed": "无效的自定义源文件",
   "isolate.loadScriptSuccess": "✔「{name}」初始化完成",
-  "isolate.updateAvailable": "[{name}]发现新版本：{log}",
+  "isolate.updateAvailable": "「{name}」有新版本",
   "kgName": "酷狗音乐",
   "kwName": "酷我音乐",
   "mgName": "咪咕音乐",

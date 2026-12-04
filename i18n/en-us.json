@@ -21,7 +21,7 @@
   "error.loadScriptFailed": "Failed to load \"{name}\", error message: {message}",
   "error.parseScriptInfoFailed": "Invalid custom source file",
   "isolate.loadScriptSuccess": "✔「{name}」initialization completed",
-  "isolate.updateAvailable": "[{name}] found new version: {log}",
+  "isolate.updateAvailable": "Update available for {name}",
   "kgName": "KuGou",
   "kwName": "Kuwo",
   "mgName": "Migu",

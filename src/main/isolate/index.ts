@@ -30,15 +30,13 @@ const createIsolate = async (scriptInfo: LXScriptInfoFull) => {
         }
       },
       async showUpdateAlert(log: string, url?: string) {
-        void app.showMessage(
-          t('isolate.updateAvailable', {
-            name: scriptInfo.name || scriptInfo.fileName,
-            log: typeof log === 'string' ? log : JSON.stringify(log),
-          }),
-          {
-            type: 'info',
-          }
-        )
+        const title = t('isolate.updateAvailable', { name: scriptInfo.name || scriptInfo.fileName })
+        void app.showMessage(title, {
+          type: 'info',
+          modal: true,
+          textSelect: true,
+          detail: url ? `${log}\n\n${url}` : log,
+        })
         console.log(`Update available:\n${log}${url ? `\nUpdate URL: ${url}` : ''}`)
       },
     },
